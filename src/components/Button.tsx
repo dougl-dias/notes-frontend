@@ -1,13 +1,14 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react'
 
-type Colors = 'primary' | 'info' | 'success' | 'warning' | 'danger' | 'transparent'
-type Sizes = 'sm' | 'md' | 'lg'
+type Color = 'primary' | 'info' | 'success' | 'warning' | 'danger' | 'transparent'
+type Size = 'sm' | 'md' | 'lg'
 type Shape = 'rounded' | 'circle'
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
-  bgColor?: Colors
-  size?: Sizes
+  bgColor?: Color
+  size?: Size
   shape?: Shape
+  isSquare?: boolean
   icon?: ReactNode
   children?: ReactNode
 }
@@ -27,6 +28,12 @@ const sizes = {
   lg: 'px-6 py-3 text-lg'
 }
 
+const squareSizes = {
+  sm: 'p-1 text-sm',
+  md: 'p-2 text-base',
+  lg: 'p-3 text-lg'
+}
+
 const shapes = {
   rounded: 'rounded-md',
   circle: 'rounded-full'
@@ -37,6 +44,7 @@ function Button({
   size = 'md',
   shape = 'rounded',
   icon,
+  isSquare = false,
   className,
   children,
   ...props
@@ -45,7 +53,12 @@ function Button({
     'font-medium inline-flex items-center justify-center transition focus:outline-none focus:ring-2 ring-purple-700/50'
 
   return (
-    <button className={[base, className, colorMap[bgColor], shapes[shape], sizes[size]].join(' ')} {...props}>
+    <button
+      className={[base, className, colorMap[bgColor], shapes[shape], isSquare ? squareSizes[size] : sizes[size]].join(
+        ' '
+      )}
+      {...props}
+    >
       {icon && icon}
       {children}
     </button>

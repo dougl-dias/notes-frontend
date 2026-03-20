@@ -9,7 +9,7 @@ interface SelectProps extends SelectHTMLAttributes<HTMLSelectElement> {
 
 function Select({ children, className, ...props }: SelectProps) {
   const base =
-    'block w-full appearance-none rounded-lg border-none bg-white/5 px-3 py-1.5 text-sm/6 text-slate-200 *:text-slate-900'
+    'text-sm/6 text-slate-100 block w-full appearance-none px-3 py-1.5 bg-white/5 rounded-md transition focus:outline-none focus:ring-2 focus:ring-purple-700 *:text-slate-900'
 
   return (
     <Field>
