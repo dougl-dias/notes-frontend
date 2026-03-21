@@ -39,7 +39,7 @@ const shapes = {
   circle: 'rounded-full'
 }
 
-function Button({
+const Button = ({
   bgColor = 'primary',
   size = 'md',
   shape = 'rounded',
@@ -48,7 +48,7 @@ function Button({
   className,
   children,
   ...props
-}: ButtonProps) {
+}: ButtonProps) => {
   const base =
     'font-medium inline-flex items-center justify-center transition focus:outline-none focus:ring-2 ring-purple-700/50'
 

@@ -4,7 +4,7 @@ interface CardProps extends HTMLAttributes<HTMLDivElement> {
   children: ReactNode
 }
 
-function Card({ children, className, ...props }: CardProps) {
+const Card = ({ children, className, ...props }: CardProps) => {
   const base = 'bg-[#172033] border border-white/10 rounded-lg shadow-md p-4'
 
   return (

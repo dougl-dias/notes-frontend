@@ -1,14 +1,16 @@
+import { useNotes } from '../hooks/useNotes'
+
 import Button from '../components/Button'
 import SidebarLink from '../components/SidebarLink'
 
 import { BiCategory } from 'react-icons/bi'
 import { FaHome, FaTrashAlt } from 'react-icons/fa'
 
-import { notes } from '../data/db'
+const Sidebar = () => {
+  const { notes } = useNotes()
 
-function Sidebar() {
   return (
-    <div className='relative w-80 h-dvh border-r border-white/10 py-4 px-6'>
+    <div className='relative w-80 min-h-screen border-r border-white/10 py-4 px-6'>
       <a href='/' className='block text-2xl font-semibold mb-6'>
         Logo
       </a>

@@ -1,6 +1,6 @@
 import { NavLink, type NavLinkProps } from 'react-router'
 
-function SidebarLink({ className, children, ...props }: NavLinkProps) {
+const SidebarLink = ({ className, children, ...props }: NavLinkProps) => {
   const base =
     'text-slate-100/50 group flex justify-between rounded transition hover:text-slate-100 hover:bg-white/5 py-2 px-3'
 

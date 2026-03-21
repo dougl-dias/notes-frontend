@@ -1,8 +1,14 @@
 import './styles/index.css'
 
 import AppRouter from './routes'
+import { NoteProvider } from './contexts/NoteContext'
 
-function App() {
-  return <AppRouter></AppRouter>
+const App = () => {
+  return (
+    <NoteProvider>
+      <AppRouter></AppRouter>
+    </NoteProvider>
+  )
 }
+
 export default App

@@ -5,7 +5,7 @@ import Select from '../components/Select'
 
 import { FaSearch } from 'react-icons/fa'
 
-function Filters() {
+const Filters = () => {
   return (
     <Card className='mb-5'>
       <div className='grid grid-cols-8 gap-3'>

@@ -7,7 +7,7 @@ interface SelectProps extends SelectHTMLAttributes<HTMLSelectElement> {
   children: ReactNode
 }
 
-function Select({ children, className, ...props }: SelectProps) {
+const Select = ({ children, className, ...props }: SelectProps) => {
   const base =
     'text-sm/6 text-slate-100 block w-full appearance-none px-3 py-1.5 bg-white/5 rounded-md transition focus:outline-none focus:ring-2 focus:ring-purple-700 *:text-slate-900'
 

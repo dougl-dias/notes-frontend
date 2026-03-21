@@ -3,7 +3,7 @@ import Button from '../components/Button'
 import { FaBars } from 'react-icons/fa6'
 import { MdLogout } from 'react-icons/md'
 
-function Header() {
+const Header = () => {
   return (
     <header className='w-full border-b border-white/10'>
       <div className='container flex items-center justify-between py-4 mx-auto'>

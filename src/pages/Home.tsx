@@ -1,3 +1,5 @@
+import { useNotes } from '../hooks/useNotes'
+
 import Header from '../layout/Header'
 import Sidebar from '../layout/Sidebar'
 import Filters from '../layout/Filters'
@@ -6,9 +8,9 @@ import Card from '../components/Card'
 
 import { NavLink } from 'react-router'
 
-import { notes } from '../data/db'
+const Home = () => {
+  const { notes } = useNotes()
 
-function Home() {
   return (
     <div className='min-h-dvh bg-[#141824] text-slate-100'>
       <div className='flex mx-auto'>
